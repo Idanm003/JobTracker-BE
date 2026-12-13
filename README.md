@@ -10,7 +10,7 @@ Frontend: [JobTracker-FE](https://github.com/Idanm003/JobTracker-FE)
 
 - Java 21, Spring Boot 4 (Web MVC, Security, Data JPA, Validation, Actuator)
 - MySQL 8.4 with Flyway migrations
-- Gradlew (wrapper included, nothing to install)
+- Gradle (wrapper included, nothing to install)
 - JUnit 5, MockMvc, Testcontainers
 
 ## Run locally
@@ -31,7 +31,7 @@ Check it: http://localhost:8080/api/health
 ```
 Docker must be running: Testcontainers starts its own MySQL for the tests.
 
-## Configurations
+## Configuration
 
 | Variable                  | Default                              | Purpose              |
 |---------------------------|--------------------------------------|----------------------|
