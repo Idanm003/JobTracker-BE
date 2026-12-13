@@ -1,6 +1,6 @@
 # Applyd: Backend API
 
-Rest API for **Applyd**. a job applications tracker. Built with Spring Boot, Spring Security and MySQL.
+Rest API for **Applyd**, a job applications tracker. Built with Spring Boot, Spring Security and MySQL.
 
 [![BACKEND CI](https://github.com/Idanm003/JobTracker-BE/actions/workflows/ci.yml/badge.svg)](https://github.com/Idanm003/JobTracker-BE/actions/workflows/ci.yml)
 
